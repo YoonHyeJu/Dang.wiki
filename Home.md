@@ -10,5 +10,14 @@ We create an app that supports matching between pet owners and pet sitters in th
 Busy pet owners who are unable to take care of their pets
 
 ### Content
-![login][https://blog.naver.com/sg51230/221924383073/]
+* Login page
+
+
+![login](https://blog.naver.com/sg51230/221924383073/login.png)
 ***
+
+* Choose the position you want to use
+![position](https://blog.naver.com/sg51230/221924436581/position.png)
+
+
+
