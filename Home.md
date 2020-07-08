@@ -1,6 +1,6 @@
-Welcome to the Dang wiki!
+# Dang
 
-Demo: https://www.youtube.com/watch?v=-7l02o8ondU
+[Demo Video - CLICK](https://www.youtube.com/watch?v=-7l02o8ondU)
 
 New Git: https://github.com/ansehoon1999/MainTermProject
 
