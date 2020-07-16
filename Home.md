@@ -2,9 +2,6 @@
 
 [Demo Video - CLICK](https://www.youtube.com/watch?v=-7l02o8ondU)
 
-New Git: https://github.com/ansehoon1999/MainTermProject
-
-* If you want to see the project code, please move to the 'New Git'
 
 ## Idea Motivation
 It may be difficult for a person who has a pet to care for his or her pet because of travel or business trips. 
